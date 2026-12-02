@@ -4,31 +4,30 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BLUD — Privacy</title>
-<meta name="description" content="How BLUD handles your messages, connected accounts and credentials.">
+<meta name="description" content="How privacy and data handling depend on your BLUD deployment and configured providers.">
 <link rel="stylesheet" href="style.css">
 <link rel="icon" href="mark.svg" type="image/svg+xml">
 </head>
 <body><div class="wrap">
 <header><img class="mark" src="mark.svg" alt=""><span class="wordmark">BLUD</span></header>
 <h1>Privacy</h1>
-<p>Last updated 1 December 2026.</p>
-<p>BLUD is under development and is not ready for public end-user production use. This page describes potential data handling, not a complete privacy notice for a hosted service. A deployment operator must publish an accurate notice before launch.</p>
-<h2>What we collect</h2>
-<p>Depending on the installation and features enabled, the application and its providers may process:</p>
+<p>Last updated 2 December 2026.</p>
+<p>BLUD is open-source, self-hostable software; this site does not provide a hosted BLUD service. The operator of the BLUD installation you use controls its deployment, data and privacy practices. This page describes the product's intended data flows, not a guarantee about a particular installation.</p>
+<h2>Data an installation may handle</h2>
 <ul>
-<li>Account identifiers, such as a phone number where phone authentication is enabled.</li>
-<li>Messages, assistant responses, task context and memory.</li>
-<li>Credentials and authorization grants for connected services.</li>
-<li>Browser content, captures and operational data associated with tasks.</li>
+<li>Account and workspace information needed by the configured authentication and application.</li>
+<li>Conversation content, persistent memory, task state and browser artifacts, depending on enabled features and storage configuration.</li>
+<li>Credentials for connected services. BLUD includes encrypted credential storage; operators are responsible for protecting encryption keys, databases and backups.</li>
 </ul>
-<h2>Why</h2>
-<p>These data may be used to authenticate users, answer requests, perform authorized tasks, retain context and operate the service. Model and provider data-use policies depend on the configured services and must be reviewed by the operator.</p>
-<h2>Who else sees it</h2>
-<p>Depending on configuration, messaging, model, browser, storage and connected-service providers may process data. Their identities, purposes and terms must be disclosed for each deployment.</p>
-<h2>Storage and retention</h2>
-<p>The application uses PostgreSQL and can use external object storage. Sensitive credentials are encrypted by application code. Storage locations, backup practices and retention periods depend on the installation and must be documented by its operator.</p>
-<h2>Your controls</h2>
-<p>A complete self-service account export and deletion workflow is not yet available. Providers may offer independent controls for revoking their grants. An operator must establish and document a data-request process before launch.</p>
-<h2>Contact</h2>
-<p><a href="mailto:ganiyusail101@gmail.com">ganiyusail101@gmail.com</a></p>
+<h2>Configured providers</h2>
+<p>To perform a task, an installation may send relevant conversation or task data to its configured model inference provider, browser execution provider, messaging provider or connected services such as Google Workspace. The providers and information involved depend on the installation and the task. Review the provider settings and their privacy and retention terms before connecting them.</p>
+<h2>Retention and your controls</h2>
+<p>Retention depends on the installation's database, storage, backups and provider settings. BLUD does not currently provide a complete end-user data export and deletion workflow. Do not assume that deleting information in one place removes copies held in backups or by external providers. Ask the operator of your installation about access, retention and deletion.</p>
+<h2>Security</h2>
+<ul>
+<li>Operators should use unique installation secrets, restrict provider permissions, protect persistent storage and backups, and configure authentication and HTTPS before exposing an installation.</li>
+<li>Browser pages, messages, files and tool outputs are untrusted input. Connected accounts should be limited to the access needed.</li>
+</ul>
+<h2>Project contact</h2>
+<p>For questions about the BLUD project, email <a href="mailto:ganiyusail101@gmail.com">ganiyusail101@gmail.com</a>. For data held by a particular installation, contact its operator.</p>
 <footer><nav><a href="index.html">Overview</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="https://github.com/vectolith/blud">Source</a></nav><p style="margin-top:14px">BLUD is built by Vectolith. Questions: <a href="mailto:ganiyusail101@gmail.com">ganiyusail101@gmail.com</a></p></footer></div></body></html>
